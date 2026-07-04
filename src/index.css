@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+
+  /* Deep navy — primary brand color, echoes the geometric navy/slate mark */
+  --color-navy-950: #0a1a2b;
+  --color-navy-900: #0f2438;
+  --color-navy-800: #16324b;
+  --color-navy-700: #1e4361;
+  --color-navy-600: #2a5578;
+
+  /* Aqua — "freshly washed" accent */
+  --color-aqua-400: #5fd8e8;
+  --color-aqua-500: #2bc4dc;
+  --color-aqua-600: #17a6bd;
+
+  /* Neutral mist backgrounds */
+  --color-mist-50: #f6f9fb;
+  --color-mist-100: #eef3f6;
+  --color-mist-200: #dde6eb;
+
+  --animate-drip: drip 2.4s ease-in-out infinite;
+  --animate-ripple: ripple 3s ease-out infinite;
+}
+
+@keyframes drip {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(10px); opacity: 1; }
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.8); opacity: 0.5; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-mist-50);
+  color: var(--color-navy-950);
+}
